@@ -1,3 +1,4 @@
-Welcome to the smster_ruby!
+Keep calm and send SMS.
 
-Clickatell
+## Instructions
+[Clickatell](https://github.com/IlyaDonskikh/smster_ruby/wiki/Clickatell)
