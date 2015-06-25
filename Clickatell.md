@@ -1,7 +1,19 @@
 Instructions for Clickatell.
 
+### Configuration
+Add configuration folder and file config/initializers/smster.rb:
+
+```ruby
+Smster.configure do |config|
+  config.clickatell_authorization_code = $YOUR_CODE
+end
+```
+
+
 ### Send sms
-`Sms::Clickatell.send_sms(to: $to, text: $text)`
+```ruby 
+Sms::Clickatell.send_sms(to: $to, text: $text)
+```
 
 **Additional attributes:** 
 * name (api: from)
