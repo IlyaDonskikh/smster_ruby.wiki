@@ -1,5 +1,3 @@
-Clickatell Instructions
-
 ### Configuration
 Add configuration folder and file config/initializers/smster.rb:
 
