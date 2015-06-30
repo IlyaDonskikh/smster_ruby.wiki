@@ -1,5 +1,5 @@
 ### Configuration
-Add configuration folder and file config/initializers/smster.rb:
+Add configuration file config/initializers/smster.rb:
 
 ```ruby
 Smster.configure do |config|
@@ -11,7 +11,7 @@ end
 
 ### Send sms
 ```ruby 
-Sms::Nexmo.send_sms(to: $to, text: $text, name: $name)
+Sms::Nexmo.send_sms(to: $to, text: $text, name: $name) # name (api: from)
 ```
 
 ### Source
