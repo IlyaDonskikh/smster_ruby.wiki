@@ -17,7 +17,9 @@ Sms::Smsru.send_sms(to: $to, text: $text)
 * test
 
 ### Calc cost
+```ruby 
 Sms::Smsru.new(to: $to, text: $text).calc_cost
+```
 
 ### Source
 https://github.com/IlyaDonskikh/smster_ruby/blob/master/lib/smster/sms/clickatell.rb
