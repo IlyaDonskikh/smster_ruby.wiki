@@ -3,7 +3,7 @@ Add configuration folder and file config/initializers/smster.rb:
 
 ```ruby
 Smster.configure do |config|
-  config.clickatell_authorization_code = $YOUR_CODE
+  config.clickatell_authorization_code = YOUR_CODE
 end
 ```
 
