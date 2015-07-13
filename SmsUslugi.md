@@ -3,8 +3,8 @@ Add configuration file config/initializers/smster.rb:
 
 ```ruby
 Smster.configure do |config|
-  config.smsru_uslugi_login = API_LOGIN
-  config.smsru_uslugi_pwd = API_PASSWORD
+  config.sms_uslugi_login = API_LOGIN
+  config.sms_uslugi_pwd = API_PASSWORD
 end
 ```
 
